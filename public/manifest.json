@@ -1,0 +1,26 @@
+{
+  "name": "반응속도 챔피언",
+  "short_name": "반응속도",
+  "description": "당신의 반응속도를 테스트하세요! 클래식, 두더지 잡기, 순서 터치 모드",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
+  "orientation": "portrait",
+  "categories": ["games", "entertainment"],
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
